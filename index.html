@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Twyford Tiles | Quality Floor & Wall Tiles</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;line-height:1.6;color:#333}
+a{text-decoration:none}
+
+/* HEADER */
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:15px 20px;
+  background:#fff;
+  box-shadow:0 2px 5px rgba(0,0,0,.1);
+  position:sticky;
+  top:0;
+  z-index:100
+}
+header h2{color:#1d2b5b}
+.menu{font-size:26px;cursor:pointer;display:none}
+nav ul{display:flex;list-style:none;gap:20px}
+nav a{color:#333;font-weight:bold}
+
+/* MOBILE MENU */
+@media(max-width:768px){
+  .menu{display:block}
+  nav{display:none;position:absolute;top:65px;left:0;width:100%;background:#fff}
+  nav ul{flex-direction:column;padding:20px}
+  nav.show{display:block}
+}
+
+/* HERO */
+.hero{
+  background:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c') center/cover no-repeat;
+  min-height:70vh;
+  display:flex;
+  align-items:center
+}
+.hero-overlay{
+  background:rgba(0,0,0,.45);
+  color:#fff;
+  padding:40px;
+  width:100%
+}
+.hero h1{font-size:36px;margin-bottom:15px}
+.hero p{max-width:500px;margin-bottom:20px}
+
+.btn{
+  display:inline-block;
+  background:#d71920;
+  color:#fff;
+  padding:12px 25px;
+  border-radius:25px;
+  font-weight:bold
+}
+
+/* SECTIONS */
+.section{padding:50px 20px}
+.section h2{text-align:center;color:#1d2b5b;margin-bottom:30px}
+
+/* PRODUCTS */
+.products{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px
+}
+.card{
+  border:1px solid #ddd;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 2px 5px rgba(0,0,0,.1)
+}
+.card img{width:100%;height:180px;object-fit:cover}
+.card div{padding:15px}
+
+/* GALLERY */
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:10px
+}
+.gallery img{width:100%;border-radius:8px}
+
+/* CONTACT */
+form{max-width:500px;margin:auto}
+input,textarea{
+  width:100%;
+  padding:10px;
+  margin-bottom:15px;
+  border:1px solid #ccc;
+  border-radius:5px
+}
+
+/* FOOTER */
+footer{
+  background:#1d2b5b;
+  color:#fff;
+  text-align:center;
+  padding:25px;
+  margin-top:40px
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>Twyford Tiles</h2>
+  <div class="menu" onclick="toggleMenu()">☰</div>
+
+  <nav id="nav">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+  <div class="hero-overlay">
+    <h1>Premium Floor & Wall Tiles</h1>
+    <p>Transform your home and commercial spaces with durable and stylish tiles from Twyford Tiles.</p>
+    <a href="#products" class="btn">View Products</a>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="section" id="products">
+  <h2>Our Products</h2>
+
+  <div class="products">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf" alt="Ceramic Tiles">
+      <div>
+        <h3>Ceramic Tiles</h3>
+        <p>Affordable and stylish for homes and offices.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600585154154-7129f2a1c71f" alt="Porcelain Tiles">
+      <div>
+        <h3>Porcelain Tiles</h3>
+        <p>Strong, water-resistant and long-lasting.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1582582494700-1c6f82c6f48d" alt="Outdoor Tiles">
+      <div>
+        <h3>Outdoor Tiles</h3>
+        <p>Perfect for patios and walkways.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section" id="gallery">
+  <h2>Project Gallery</h2>
+
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1598300056393-4aac492f4344">
+    <img src="https://images.unsplash.com/photo-1588854337115-1c67d9247e0b">
+    <img src="https://images.unsplash.com/photo-1615874959474-d609969a20ed">
+    <img src="https://images.unsplash.com/photo-1600585154154-7129f2a1c71f">
+  </div>
+  </section>
